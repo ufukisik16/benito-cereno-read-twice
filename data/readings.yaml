@@ -1,0 +1,565 @@
+# What was really happening at each disguised moment of the day.
+#
+#   seen     the words in the story, before the disguise falls
+#   told     how the moment is explained away (optional)
+#   told_as  himself: how Captain Delano takes it
+#            others:  what somebody aboard tells him
+#            story:   what the narrator lets you suppose
+#   so       what was really happening, quoted from elsewhere in the story
+#   witness  oath:     Don Benito's deposition
+#            after:    Don Benito, talking on the voyage to Lima
+#            narrator: the story itself, once the disguise is off
+#   basis    stated:   the book itself joins the two
+#            inferred: the book gives the facts, and the reader joins them
+#
+# Every quotation must be found exactly once in data/story.json. `npm run check` tests that.
+
+- id: canvas
+  title: The covered bow
+  seen: canvas wrapped about that part
+  told: either to protect it while undergoing a re-furbishing, or else decently to hide its decay
+  told_as: story
+  so:
+    - straightway he ordered the figure on the bow to be covered with canvas, as for repairs
+    - a skeleton, which had been substituted for the ship’s proper figure-head
+  witness: oath
+  basis: stated
+  note: The skeleton is Alexandro Aranda’s. He owned most of the captives aboard.
+
+- id: chalk
+  title: The chalked sentence
+  seen: “Seguid vuestro jefe” (follow your leader)
+  told: as in a sailor freak
+  told_as: story
+  so:
+    - “Keep faith with the blacks from here to Senegal, or you shall in spirit, as now in body, follow your leader,”
+    - the negro Babo was he who traced the inscription below it
+  witness: oath
+  basis: stated
+  note: A threat to the Spanish sailors, left in the open. The leader they would follow is Aranda.
+
+- id: common-tale
+  title: One voice
+  seen: as with one voice, all poured out a common tale of suffering
+  so:
+    - again and again he harangued the Spaniards and his companions, informing them of his intent, and of his devices, and of the invented story that this deponent was to tell
+  witness: oath
+  basis: stated
+  note: They had two or three hours to rehearse. The thirst was real; much of the tale was not.
+
+- id: oakum
+  title: The oakum-pickers
+  seen: picking the junk into oakum
+  told: those bed-ridden old knitting women, the oakum-pickers
+  told_as: himself
+  so:
+    - the negro Babo appointed the four aged negroes, who were calkers, to keep what domestic order they could on the decks
+  witness: oath
+  basis: stated
+  note: Four elders, placed where they could see the whole deck and steady it.
+
+- id: hatchets
+  title: The hatchet-polishers
+  seen: the cross-legged figures of six other blacks; each with a rusty hatchet in his hand
+  told: I have had several cases of knives and hatchets daily brought up for overhauling and cleaning.
+  told_as: others
+  so:
+    - as if to clean certain hatchets (in cases, which were part of the cargo), but in reality to use them, and distribute them at need
+  witness: oath
+  basis: stated
+  note: An armed guard with its arsenal beside it, set where the visitor could not fail to look.
+
+- id: at-his-side
+  title: The man at his side
+  seen: in whose rude face, as occasionally, like a shepherd’s dog, he mutely turned it up into the Spaniard’s, sorrow and affection were equally blended
+  told: less a servant than a devoted companion
+  told_as: story
+  so:
+    - did not leave the deponent one moment; that this was in order to observe the deponent’s actions and words
+  witness: oath
+  basis: stated
+  note: What looks like devotion is watch-keeping.
+
+- id: disdain
+  title: The captain’s coldness
+  seen: a sort of sour and gloomy disdain
+  told: this the American in charity ascribed to the harassing effects of sickness
+  told_as: himself
+  so:
+    - at those very times my heart was frozen; I could not look at you
+  witness: after
+  basis: stated
+  note: Don Benito explains his manner himself, once he is free to.
+
+- id: falters
+  title: The story he is asked for
+  seen: like some somnambulist suddenly interfered with, vacantly stared at his visitor
+  told: It was just the manner of one making up his tale for evil purposes, as he goes.
+  told_as: himself
+  so:
+    - in every particular he informed the deponent what part he was expected to enact in every device, and what story he was to tell on every occasion
+  witness: oath
+  basis: inferred
+  note: Later in the day Delano half guesses it. The tale is made up, but not by the man who tells it.
+
+- id: port
+  title: Where she sailed from
+  seen: sailed from Buenos Ayres bound to Lima
+  so:
+    - he set sail with his ship from the port of Valparaiso, bound to that of Callao
+  witness: oath
+  basis: stated
+  note: The ship was never off Cape Horn on this voyage. The storms there belong to the invented tale.
+
+- id: watched-face
+  title: The supporting arm
+  seen: keeping his eye fixed on his face, as if to watch for the first sign of complete restoration, or relapse
+  so:
+    - that dagger would be alert as his eye
+  witness: oath
+  basis: inferred
+  note: The arm holds Don Benito up. It also holds him still.
+
+- id: fetters
+  title: No fetters needed
+  seen: their owner was quite right in assuring me that no fetters would be needed with his blacks
+  so:
+    - none wore fetters, because the owner, his friend Aranda, told him that they were all tractable
+  witness: oath
+  basis: stated
+  note: This part of the tale is true. It is how the revolt became possible, and Delano hears it as praise.
+
+- id: sword
+  title: The silver-mounted sword
+  seen: a slender sword, silver mounted
+  told: more for utility than ornament
+  told_as: story
+  so:
+    - not, indeed, a sword, but the ghost of one. The scabbard, artificially stiffened, was empty
+  witness: narrator
+  basis: stated
+  note: A costume, down to the weapon.
+
+- id: finery
+  title: The rich clothes
+  seen: a certain precision in his attire curiously at variance with the unsightly disorder around
+  told: almost to suggest the image of an invalid courtier tottering about London streets in the time of the plague
+  told_as: story
+  so:
+    - worn by him on the day whose events have been narrated, had not willingly been put on
+  witness: narrator
+  basis: stated
+  note: He was dressed for the part of captain.
+
+- id: excitement
+  title: Drawn aside
+  seen: “This excitement is bad for master,” whispered the servant
+  told: like the sudden kindling in his cheek, was but febrile and transient
+  told_as: himself
+  so:
+    - if he varied in the least, or uttered any word, or gave any look that should give the least intimation of the past events or present state, he would instantly kill him
+  witness: oath
+  basis: inferred
+  note: Don Benito’s face had just lit up at the offer of three American seamen. Hope is a look that gives something away.
+
+- id: knife
+  title: The boy with the knife
+  seen: seized a knife, and, though called to forbear by one of the oakum-pickers, struck the lad over the head
+  told: merely the sport of the lad
+  told_as: others
+  so:
+    - one of the ship-boys feeling, from Captain Amasa Delano’s presence, some hopes of release, and not having enough prudence, dropped some chance-word respecting his expectations
+  witness: oath
+  basis: stated
+  note: The boy lived. The word he dropped was about being rescued by Delano, who is looking on.
+
+- id: appointed
+  title: Who gives the orders
+  seen: “What posts they fill, I appointed them,”
+  told: as if resenting some supposed satiric reflection
+  told_as: story
+  so:
+    - them he stationed on the break of the poop, as if to clean certain hatchets
+  witness: oath
+  basis: stated
+  note: The posts are Babo’s. Don Benito has to claim them, with Babo standing beside him.
+
+- id: fever
+  title: How Aranda died
+  seen: “Died of the fever. Oh, could I but—”
+  told: what it is that gives the keener edge to your grief
+  told_as: himself
+  so:
+    - the negro Babo commanded the Ashantee Martinqui and the Ashantee Lecbe to go and commit the murder
+  witness: oath
+  basis: stated
+  note: Delano hears a man who has lost a friend at sea, and he is right. He has the wrong cause. The unfinished sentence is as near as Don Benito comes to telling.
+
+- id: remains
+  title: The friend’s remains
+  seen: Were your friend’s remains now on board this ship, Don Benito
+  told: the victim of that sad superstition which associates goblins with the deserted body of man
+  told_as: himself
+  so:
+    - “’Tis he, Aranda! my murdered, unburied friend!”
+  witness: narrator
+  basis: stated
+  note: The remains are on board. Delano was rowed past them this morning.
+
+- id: chains
+  title: Atufal’s chains
+  seen: the terminating links padlocked together at a broad band of iron
+  told: This is some mulish mutineer
+  told_as: himself
+  so:
+    - the device of presenting Atufal, his right hand man, as chained, though in a moment the chains could be dropped
+  witness: oath
+  basis: stated
+  note: Delano is right that he is a mutineer.
+
+- id: slave-of-the-white
+  title: Who was only a poor slave
+  seen: a black man’s slave was Babo, who now is the white’s
+  so:
+    - he ordered every murder, and was the helm and keel of the revolt
+  witness: oath
+  basis: inferred
+  note: Babo gives his own history to the visitor, in the servant’s part he has written for himself.
+
+- id: key
+  title: The padlock and the key
+  seen: “So, Don Benito—padlock and key—significant symbols, truly.”
+  told: playful allusion to the Spaniard’s singularly evidenced lordship over the black
+  told_as: himself
+  so:
+    - with all the appearance of submission of the humble slave, did not leave the deponent one moment
+  witness: oath
+  basis: inferred
+  note: The key hangs from the neck of a man who is himself a prisoner.
+
+- id: whispers
+  title: Whispering by the skylight
+  seen: began whispering together in low voices
+  told: Some low-born adventurer, masquerading as an oceanic grandee
+  told_as: himself
+  so:
+    - by a secret sign the negro Babo drew him (the deponent) aside, the act appearing as if originating with the deponent
+  witness: oath
+  basis: stated
+  note: There is a masquerade. Delano has the wrong man in the mask.
+
+- id: questions
+  title: How many men, and will they be aboard to-night?
+  seen: “And—and will be to-night, Señor?”
+  told: putting idle questions without sense or object
+  told_as: himself
+  so:
+    - that very night he (the deponent) would be captain of two ships, instead of one
+  witness: oath
+  basis: stated
+  note: Babo means to take the Bachelor’s Delight while her crew is off fishing. Delano’s answer tells him when.
+
+- id: linen
+  title: Fine linen under a tarred shirt
+  seen: a soiled under garment of what seemed the finest linen
+  told: Has he been robbing the trunks of the dead cabin-passengers?
+  told_as: himself
+  so:
+    - the young Don Joaquin, Marques de Aramboalaza, like Hermenegildo Gandix, the third clerk, was degraded to the office and appearance of a common seaman
+  witness: oath
+  basis: inferred
+  note: Not a sailor who robbed a passenger, but a passenger made to dress as a sailor. The jewel, a moment later, says which one.
+
+- id: jewel
+  title: The sparkle in the hatchway
+  seen: a sparkle in the shadowy hatchway
+  told: It was no lamp—no match—no live coal. Could it have been a jewel?
+  told_as: himself
+  so:
+    - on the person of Don Joaquin was found secreted a jewel
+  witness: oath
+  basis: inferred
+  note: It was meant for a shrine in Lima, in thanks for a safe voyage. He did not live to give it.
+
+- id: thrown-down
+  title: The sailor dashed to the deck
+  seen: they dashed him to the deck, despite the earnest cries of the oakum-pickers
+  told: a piece of insolence passed over without so much as a reprimand
+  told_as: himself
+  so:
+    - who, the same day, with another negro, had thrown him down and jumped upon him
+  witness: oath
+  basis: inferred
+  note: The sailor seems to be Bartholomew Barlo, who tried that night to stab one of the two men, by then a chained prisoner. Delano stopped him.
+
+- id: doubloons
+  title: Fifty doubloons
+  seen: what will you take for him? Would fifty doubloons be any object?
+  told: the strange vanity of a faithful slave
+  told_as: story
+  so:
+    - whose brain, not body, had schemed and led the revolt, with the plot
+  witness: narrator
+  basis: stated
+  note: Delano offers to buy the man who commands the ship.
+
+- id: meaning-glance
+  title: The sailors look back
+  seen: returned the glance and with a sort of meaning
+  told: He rubbed his eyes, and looked again; but again seemed to see the same thing
+  told_as: himself
+  so:
+    - some attempts were made by the sailors, and one by Hermenegildo Gandix, to convey hints to him of the true state of affairs
+  witness: oath
+  basis: stated
+  note: This is one of several such looks. None of them gets through.
+
+- id: tar-pot
+  title: The hand in the tar-pot
+  seen: a face which would have been a very fine one but for its haggardness
+  told: be sure that man there has fouled his hand in it, even as now he fouls it in the pitch
+  told_as: himself
+  so:
+    - there were, among the apparent crew, a passenger and one of the clerks disguised by the negro Babo
+  witness: oath
+  basis: inferred
+  note: This may be one of the two disguised men. The book never says which sailor he is, but Babo once had hot tar poured on the hands of the passenger, Don Joaquin. Delano takes the man’s misery for guilt and walks past him.
+
+- id: old-tar
+  title: The old sailor hangs his head
+  seen: the man at once hung his head below its previous level
+  told: did that old whiskerando yonder betray a consciousness of ill desert
+  told_as: himself
+  so:
+    - there were thereabout some others who were constantly on the watch, and likewise understood the Spanish
+  witness: oath
+  basis: inferred
+  note: He sits between two men who only seem half asleep.
+
+- id: marlingspike
+  title: The beckoning sailor
+  seen: made what seemed an imperfect gesture towards the balcony
+  told: Something the man had sought to communicate, unbeknown to any one, even to his captain
+  told_as: himself
+  so:
+    - these attempts were ineffectual, owing to fear of incurring death
+  witness: oath
+  basis: inferred
+  note: He breaks off as if he had heard a step. Delano comes close to the truth here, then decides that Don Benito is the danger.
+
+- id: knot
+  title: The knot
+  seen: “Undo it, cut it, quick.”
+  told: the old knotter was simple-witted, but harmless
+  told_as: others
+  so:
+    - Luys Galgo, a sailor about sixty years of age, and formerly of the king’s navy, was one of those who sought to convey tokens to Captain Amasa Delano
+    - at last into the hold, and there was made away with
+  witness: oath
+  basis: inferred
+  note: An aged sailor here and an aged sailor there; the book leaves you to tie them together. If it is Galgo, the knot cost him his life.
+
+- id: half-rose
+  title: The moment at the gangway
+  seen: suddenly the hatchet-polishers half rose, and a rapid cry came from Don Benito
+  told: he could not but marvel at the panic by which himself had been surprised
+  told_as: himself
+  so:
+    - distribute them at need, and at a given word he told them
+  witness: oath
+  basis: inferred
+  note: Delano had told the crowd to stand back, half in jest. A word ran along the oakum-pickers, the hatchets rose, and Don Benito cried out, it seems because he took it for the signal.
+
+- id: boats
+  title: The missing boats
+  seen: “They were stove in the gales, Señor.”
+  so:
+    - the negro Babo commanded all the boats to be destroyed but the long-boat, which was unseaworthy, and another, a cutter in good condition
+  witness: oath
+  basis: stated
+  note: Broken so that no sailor could escape in them.
+
+- id: cape-horn
+  title: Who spoke of Cape Horn?
+  seen: “Cape Horn?—who spoke of Cape Horn?”
+  told: with almost equal astonishment at this eating of his own words
+  told_as: himself
+  so:
+    - that off Cape Horn, and in a subsequent fever, many negroes had died
+  witness: oath
+  basis: inferred
+  note: He has lost his place in the tale he was given. Babo’s next words are about shaving.
+
+- id: shaving-time
+  title: Shaving-time
+  seen: always to remind him to a minute, when shaving-time comes
+  told: another strange instance of his host’s capriciousness
+  told_as: himself
+  so:
+    - devised many expedients, in some of them uniting deceit and defense
+  witness: oath
+  basis: inferred
+  note: No such order need ever have been given. It ends a dangerous conversation and puts a razor in Babo’s hand.
+
+- id: flag
+  title: The bright apron
+  seen: a great piece of bunting of all hues
+  told: an odd instance of the African love of bright colors and fine shows
+  told_as: himself
+  so:
+    - performing the office of an officious servant with all the appearance of submission of the humble slave
+  witness: oath
+  basis: inferred
+  note: The bunting is the flag of Spain, used to catch soap. Delano sees the insult and calls it a love of color.
+
+- id: headsman
+  title: The headsman and the block
+  seen: in the black he saw a headsman, and in the white a man at the block
+  told: one of those antic conceits, appearing and vanishing in a breath
+  told_as: himself
+  so:
+    - always threatening him with instant death if he varied in the least
+  witness: oath
+  basis: inferred
+  note: The razor is at Don Benito’s throat, in the hand of the man who has threatened him with death. For the length of a breath, Delano sees exactly what is in front of him.
+
+- id: first-blood
+  title: Babo’s first blood
+  seen: just then the razor drew blood
+  told: so nervous he can’t even bear the sight of barber’s blood
+  told_as: himself
+  so:
+    - showing a dagger, which he carried hid
+  witness: oath
+  basis: inferred
+  note: Delano had just said he found the long calm hard to believe. Whether the hand slipped, the book does not say.
+
+- id: play
+  title: The play of the barber
+  seen: acting out, both in word and deed, nay, to the very tremor of Don Benito’s limbs, some juggling play before him
+  told: regarding the notion as a whimsy
+  told_as: himself
+  so:
+    - acting then the part of principal owner, and a free captain of the ship
+  witness: oath
+  basis: stated
+  note: He has it. He gives it up because he can’t think what such a play would be for.
+
+- id: cheek
+  title: The cut cheek
+  seen: Captain Delano perceived that the cheek was bleeding
+  told: Ah this slavery breeds ugly passions in man.
+  told_as: himself
+  so:
+    - the devices which offered contradictions to the true state of affairs
+  witness: oath
+  basis: inferred
+  note: Babo most likely cut himself. It turns the razor round, so that the master seems the cruel one. Delano’s remark on slavery is true, and he does not follow it any further.
+
+- id: steward
+  title: The good steward
+  seen: “Francesco is a good man,”
+  told: the king of kind hearts and polite fellows
+  told_as: himself
+  so:
+    - proposed, to the negro Babo, poisoning a dish for the generous Captain Amasa Delano
+  witness: oath
+  basis: stated
+  note: This is said just before they sit down to eat. Babo had forbidden the poison, because he had other plans.
+
+- id: behind-the-chair
+  title: Behind the wrong chair
+  seen: stood behind, not his master’s chair, but Captain Delano’s
+  told: by facing him he could the more readily anticipate his slightest want
+  told_as: story
+  so:
+    - for the negro Babo understands well the Spanish
+  witness: oath
+  basis: inferred
+  note: From there he can see Don Benito’s face, and Delano cannot see his.
+
+- id: havoc
+  title: Why so many Spaniards died
+  seen: the scurvy and fever should have committed such wholesale havoc upon the whites
+  told: As if this question reproduced the whole scene of plague before the Spaniard’s eyes
+  told_as: story
+  so:
+    - successively killed eighteen men of those who were sleeping upon deck
+  witness: oath
+  basis: stated
+  note: They were killed, most of them on the first night. Don Benito’s answer, when it comes, is about the constitution of races.
+
+- id: private-word
+  title: A private word
+  seen: there is an interference with the full expression of what I have to say to you
+  told: But it is only his querulousness
+  told_as: himself
+  so:
+    - without having had it in his power to tell a single word, or give him the least hint
+  witness: oath
+  basis: stated
+  note: Delano wants to talk about the price of sails. Don Benito would have had something to say as well.
+
+- id: breeze
+  title: The unwelcome breeze
+  seen: seemed to have even less welcome for the breeze than the calm
+  told: bitter experience has taught him that one ripple does not make a wind
+  told_as: himself
+  so:
+    - thinking of what, both on board this ship and your own, hung, from other hands, over my kind benefactor
+  witness: after
+  basis: inferred
+  note: The wind that brings the San Dominick in also brings her alongside Delano’s ship.
+
+- id: threshold
+  title: Atufal at the door
+  seen: Atufal, monumentally fixed at the threshold
+  told: singularly attesting docility even in sullenness
+  told_as: story
+  so:
+    - Atufal was his lieutenant in all
+  witness: oath
+  basis: inferred
+  note: Not a punished man at his post, but an officer at his.
+
+- id: helmsman
+  title: The hopeful helmsman
+  seen: the two blacks eyed the sailor intently
+  so:
+    - one of the seamen, steering at the time, endangered himself by letting the blacks remark some expression in his countenance
+  witness: oath
+  basis: stated
+  note: He had chuckled at being asked whether he wanted to get into the harbor. He was careful after that, and got away with it.
+
+- id: cannot-go
+  title: “I cannot go”
+  seen: decisively and repulsively repeated Don Benito
+  told: Captain Delano’s pride began to be roused
+  told_as: himself
+  so:
+    - Had I dropped the least hint, made the least advance towards an understanding between us, death, explosive death—yours as mine—would have ended the scene.
+  witness: after
+  basis: inferred
+  note: Coffee aboard the Bachelor’s Delight would be freedom. He had looked at the ship with longing, and Babo had looked at him.
+
+- id: hands
+  title: The hand he will not let go
+  seen: retained it in his, across the black’s body
+  told: as if full of kindly contrition
+  told_as: story
+  so:
+    - would never in this world have wakened again
+  witness: after
+  basis: stated
+  note: He believes he is saying goodbye to a man who will be killed in the night.
+
+- id: leap
+  title: The leap
+  seen: Don Benito sprang over the bulwarks, falling at the feet of Captain Delano
+  told: this plotting pirate means murder!
+  told_as: himself
+  so:
+    - Not Captain Delano, but Don Benito, the black, in leaping into the boat, had intended to stab.
+  witness: narrator
+  basis: stated
+  note: Delano seizes the wrong man, as he has all day. Here the disguise comes off, and the marks stop.
