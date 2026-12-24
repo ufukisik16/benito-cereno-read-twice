@@ -9,7 +9,9 @@ Herman Melville's *Benito Cereno* hides its real story in plain sight. This is a
 
 ## Read it
 
-You need Node 22.22 or later in the 22 line, 24.15 or later in the 24 line, or 26.
+**[Read it here](https://ufukisik16.github.io/benito-cereno-read-twice/)**, on a computer or a phone.
+
+To build your own copy, you need Node 22.22 or later in the 22 line, 24.15 or later in the 24 line, or 26.
 
 ```sh
 npm install
