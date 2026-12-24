@@ -8,7 +8,7 @@ import night from './plates/night.webp?inline'
 import { Bells, Story } from './Story.jsx'
 
 const KEY = 'benito-cereno'
-const GROUND = { first: '#cdd0cb', second: '#10171c' }
+const GROUND = { first: '#cdd0cb', second: '#20292d' }
 const GAP = 12 // clear space left between the bar and whatever is brought under it
 
 const recall = () => {

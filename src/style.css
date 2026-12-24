@@ -10,12 +10,12 @@
   font-size: 112.5%;
 }
 :root[data-watch='second'] {
-  --ground: #10171c;
-  --leaf: #17212a;
-  --ink: #ded6be;
-  --quiet: #9aa7a7;
-  --rule: #44535b;
-  --accent: #e0a45a;
+  --ground: #20292d;
+  --leaf: #293439;
+  --ink: #cfc8b6;
+  --quiet: #a0aba9;
+  --rule: #4f5d62;
+  --accent: #d3a873;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -134,12 +134,12 @@ h1 {
 .moment {
   cursor: pointer;
   padding-bottom: 0.2em;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4'%3E%3Cpath d='M0 3.500C2.500 3.500 4.500.5 7 .5' fill='none' stroke='%23e0a45a' stroke-width='1.400'/%3E%3C/svg%3E") 0 100% / 7px 4px repeat-x;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4'%3E%3Cpath d='M0 3.500C2.500 3.500 4.500.5 7 .5' fill='none' stroke='%23b8925f' stroke-width='1.400'/%3E%3C/svg%3E") 0 100% / 7px 4px repeat-x;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
-.moment:hover, .moment[aria-expanded='true'] { background-color: #3a2c1a; }
-mark { color: inherit; background: #3a2c1a; box-shadow: 0 0 0 0.12em #3a2c1a; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.moment:hover, .moment[aria-expanded='true'] { background-color: #43402f; }
+mark { color: inherit; background: #43402f; box-shadow: 0 0 0 0.12em #43402f; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 
 /* An entry in the log */
 .entry {
